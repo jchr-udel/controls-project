@@ -1,0 +1,13 @@
+\begin{tabular}{llllll}
+\toprule
+ &  & $\alpha$ & K & $\tau$ & R$^2$ \\
+drug & variable &  &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{Dopamine} & MAP & 2.16 & 3 & 2.12 & 0.992 \\
+ & CO & 2.18 & 5 & 5.08 & 0.998 \\
+\cline{1-6}
+\multirow[t]{2}{*}{SNP} & MAP & 1.08 & -6 & 0.693 & 0.996 \\
+ & CO & 1.07 & 12 & 0.697 & 0.999 \\
+\cline{1-6}
+\bottomrule
+\end{tabular}

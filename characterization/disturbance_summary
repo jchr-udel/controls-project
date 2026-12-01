@@ -1,0 +1,9 @@
+\begin{tabular}{llllll}
+\toprule
+ & baseline & $\alpha$ & K & $\tau$ & R$^2$ \\
+variable &  &  &  &  &  \\
+\midrule
+MAP & 120 & 0.0328 & -2 & 6.97 & 0.998 \\
+CO & 130 & -0.00392 & -5 & 7 & 1 \\
+\bottomrule
+\end{tabular}
